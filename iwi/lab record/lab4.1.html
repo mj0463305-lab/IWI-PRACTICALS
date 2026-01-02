@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Manipulation Example 2</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 25px;
+        }
+
+        #message {
+            background: #ffe4b5;
+            padding: 15px;
+            width: 280px;
+            margin-bottom: 20px;
+            border-left: 5px solid orange;
+        }
+
+        button {
+            padding: 10px 15px;
+            margin-right: 10px;
+            background: teal;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h2 id="heading">Hello User!</h2>
+
+    <div id="message">Click a button to change the text</div>
+
+    <button onclick="changeHeading()">Change Heading</button>
+    <button onclick="changeMessage()">Change Message</button>
+
+    <script>
+        function changeHeading() {
+            const h = document.getElementById("heading");
+            h.innerHTML = "Heading Changed using getElementById()!";
+        }
+
+        function changeMessage() {
+            const msg = document.querySelector("#message");
+            msg.innerHTML = "Message updated using querySelector()!";
+        }
+    </script>
+
+</body>
+</html>

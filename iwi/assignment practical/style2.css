@@ -1,0 +1,56 @@
+body {
+    background: #f3f4f6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.card {
+    width: 50rem;
+    height: 25rem;
+    border: 6px solid #2563eb;
+    padding: 18px;
+    background: ghostwhite;
+    border-radius: 8px;
+}
+
+img {
+    width: 20rem;
+    height: 25rem;
+}
+
+.s {
+  float: right;
+  position: relative;
+  right: 10em;
+  bottom: 28rem;
+  font-size: 2rem;
+  font-weight: bolder;
+}
+
+.p {
+  float: right;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 1.7rem;
+  height: 1.9rem;
+  border: 2px solid grey;
+  border-radius: 5px;
+  position: relative;
+  bottom: 24rem;
+  margin: 7px;
+  padding: 6px;
+}
+
+.b {
+  padding: 10px 48px;
+  border-radius: 6px;
+  background: #1f5a9bdb;
+  color: #fff;
+  position: relative;
+  bottom: 19rem;
+  left: 349px;
+  margin-left: 2rem;
+}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Check Even Number</title>
+    <style>
+        body {
+            background: #eeefff;
+            font-family: "Segoe UI", sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .card {
+            background: #ffffff;
+            padding: 35px;
+            width: 380px;
+            border-radius: 20px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+            text-align: center;
+        }
+
+        .card {
+            box-shadow: 0px 2px 5px rgba(0,0,0,0.15);
+        }
+
+        h1 {
+            text-align: center;
+            border: 2px solid #d0dbff;
+            color: #253f8b;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+        }
+
+        h2 {
+            margin-top: 20px;
+            font-size: 22px;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Check Even Number</h1>
+        <h2 id="result"> </h2>
+    </div>
+    <script>
+const isEven = (num) => num % 2 == 0;
+let number = 12;
+
+if (isEven(number)) {
+document.getElementById("result").innerHTML =
+number + " is an EVEN number.";
+} else {
+document.getElementById("result").innerHTML =
+number + " is an ODD number.";
+}
+</script>
+</body>
+</html>

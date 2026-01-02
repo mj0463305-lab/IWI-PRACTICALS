@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merge Arrays</title>
+    <style>
+        body {
+            background: #efefef;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 50px;
+        }
+        div {
+            width: 60%;
+            margin: 20px auto;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            font-size: 20px;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <h1>Merge Two Arrays Using Spread Operator</h1>
+    <h2 id="array1"></h2>
+    <h2 id="array2"></h2>
+    <h2 id="merged"></h2>
+
+    <script>
+        const array1 = [1, 2, 3];
+        const array2 = [4, 5, 6];
+
+        document.getElementById("array1").innerHTML = "Array 1: " + array1;
+        document.getElementById("array2").innerHTML = "Array 2: " + array2;
+
+        const mergedArray = [...array1, ...array2];
+
+        document.getElementById("merged").innerHTML = "Merged Array: " + mergedArray;
+    </script>
+</body>
+</html>

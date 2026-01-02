@@ -1,0 +1,72 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f2f4f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(to right, green, yellowgreen);
+    color: white;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 2px 8px grey;
+}
+
+header p {
+    font-size: 18px;
+    margin-top: 5px;
+}
+
+main {
+    width: 80%;
+    margin: 25px auto;
+}
+
+section {
+    background: white;
+    margin-bottom: 25px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px grey;
+}
+
+h2 {
+    color: crimson;
+    margin-bottom: 10px;
+    border-left: 5px solid green;
+    padding-left: 10px;
+    text-transform: uppercase;
+}
+
+p {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+th,
+td {
+    border: 1px solid grey;
+    padding: 10px;
+}
+
+th {
+    background-color: green;
+    color: white;
+}
+
+footer {
+    text-align: center;
+    background-color: grey;
+    color: white;
+    padding: 15px 0;
+    width: 100%;
+    font-size: 15px;
+}

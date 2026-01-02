@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Show / Hide & Toggle Class</title>
+
+    <style>
+        .hidden {
+            display: none;
+        }
+
+        .box {
+            width: 250px;
+            padding: 15px;
+            background: lightblue;
+            margin-top: 10px;
+            border-radius: 8px;
+        }
+
+        .dark-mode {
+            background: black;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <h2 id="title">Hello User!</h2>
+
+    <button id="toggleBoxBtn">Show / Hide Box</button>
+    <button id="darkModeBtn">Toggle Dark Mode</button>
+
+    <div id="infoBox" class="box hidden">
+        This is an information box.
+    </div>
+
+    <script>
+        const box = document.getElementById("infoBox");
+        const toggleBoxBtn = document.getElementById("toggleBoxBtn");
+        const darkModeBtn = document.getElementById("darkModeBtn");
+        const body = document.body;
+
+        toggleBoxBtn.addEventListener("click", () => {
+            box.classList.toggle("hidden");
+        });
+
+        
+        darkModeBtn.addEventListener("click", () => {
+            body.classList.toggle("dark-mode");
+        });
+    </script>
+
+</body>
+</html>

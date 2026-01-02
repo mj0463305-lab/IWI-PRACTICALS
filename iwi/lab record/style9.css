@@ -1,0 +1,40 @@
+h1 {
+    background-color: navy;
+    text-align: center;
+    color: white;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    font-size: 4rem;
+    margin: 0;
+}
+
+h2 {
+    background-color: #ddf2f2;
+    text-align: center;
+    border-radius: 1rem;
+    padding: 2.1rem;
+    margin: 1rem;
+    font-size: 2rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+}
+
+.box {
+    padding: 2.5rem;
+    border-radius: 1.3rem;
+    border: 0.3rem solid grey;
+    text-align: center;
+    font-size: 1.5rem;
+    background-color: whitesmoke;
+    margin: 1.5rem;
+}
+
+@media (max-width: 600px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}

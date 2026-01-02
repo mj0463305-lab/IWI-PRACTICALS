@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Validation Example</title>
+</head>
+<body>
+    <h2>Registration Form</h2>
+    <form onsubmit="return validateform()">
+        Name: <br>
+        <input type="text" id="name" oninput="clearError('nameError')">
+        <p id="nameError" style="color: red;"></p>
+
+        Email: <br>
+        <input type="email" id="email" oninput="clearError('emailError')">
+        <p id="emailError" style="color: red;"></p>
+
+        Password: <br>
+        <input type="password" id="pass" oninput="clearError('passError')">
+        <p id="passError" style="color: red;"></p>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <script>
+    
+        function validateForm() {
+            let name = document.getElementById("name").value.trim();
+            let email = document.getElementById("email").value.trim();
+            let pass = document.getElementById("pass").value.trim();
+            let isValid = true;
+
+            if (name === "") {
+                document.getElementById("nameError").innerHTML = "Name is required";
+                isValid = false;
+            }
+
+            if (!email.includes("@") || !email.includes(".")) {
+                document.getElementById("emailError").innerHTML = "Enter a valid email";
+                isValid = false;
+            }
+
+            if (pass.length < 6) {
+                document.getElementById("passError").innerHTML = "Password must be at least 6 characters";
+                isValid = false;
+            }
+            if (!isValid) {
+                 alert("Please fix the errors before submitting!");
+                  return false;
+              }
+
+              alert("Form Submitted Successfully!");
+              return true;
+          }
+
+          function clearError(id) {
+                          document.getElementById(id).innerHTML = ""; 
+                                 }
+      </script>
+  </body>
+  </html>

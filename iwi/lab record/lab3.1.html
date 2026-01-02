@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CALCULATOR</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            width: 300px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 8px 0;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        button {
+            width: 90%;
+            padding: 12px;
+            margin: 8px 0;
+            background: #248fc9;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #45a049;
+        }
+
+        h4 {
+            margin-top: 15px;
+            color: #333;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Simple Calculator</h2>
+        <input type="number" id="n1" placeholder="Enter first number">
+        <input type="number" id="n2" placeholder="Enter second number">
+
+        <button onclick="add()">ADD</button>
+        <button onclick="multiply()">MULTIPLY</button>
+        <button onclick="divide()">DIVIDE</button>
+        <button onclick="subtraction()">SUBTRACT</button>
+
+        <h4 id="result"></h4>
+    </div>
+
+    <script>
+        // Logic Functions
+        function sum(x, y) { return x + y; }
+        function sub(x, y) { return x - y; }
+        function multi(x, y) { return x * y; }
+        function div(x, y) { return x / y; }
+
+        // Interface Functions
+        function add() {
+            let num1 = parseInt(document.getElementById("n1").value);
+            let num2 = parseInt(document.getElementById("n2").value);
+            let addition = sum(num1, num2);
+            document.getElementById("result").innerHTML = "Addition: " + addition;
+        }
+
+        function multiply() {
+            let num1 = parseInt(document.getElementById("n1").value);
+            let num2 = parseInt(document.getElementById("n2").value);
+            let multiplication = multi(num1, num2);
+            document.getElementById("result").innerHTML = "Multiplication: " + multiplication;
+        }
+
+        function divide() {
+            let num1 = parseInt(document.getElementById("n1").value);
+            let num2 = parseInt(document.getElementById("n2").value);
+            let division = div(num1, num2);
+            document.getElementById("result").innerHTML = "Division: " + division;
+        }
+
+        function subtraction() {
+            let num1 = parseInt(document.getElementById("n1").value);
+            let num2 = parseInt(document.getElementById("n2").value);
+            let subt = sub(num1, num2);
+            document.getElementById("result").innerHTML = "Subtraction: " + subt;
+        }
+    </script>
+
+</body>
+</html>

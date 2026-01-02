@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REMOVE DUPLICATES</title>
+    <style>
+        body {
+            background: #f2f2f2;
+            text-align: center;
+            padding-top: 120px;
+        }
+
+        div {
+            background: #ffffff;
+            width: 600px;
+            margin: 20px auto;
+            padding: 45px;
+            border-radius: 10px;
+            box-shadow: 4px 10px rgba(0,0,0,0.1);
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <u><h1>REMOVE DUPLICATES ELEMENTS FORM AN ARRAY</h1></u>
+    <h2 id="result"></h2>
+    <div><h2 id="result2"></h2></div>
+
+    <script>
+        let arr = [4, 2, 1, 2, 4, 3];
+        arr.sort();
+        let arr2 = [];
+        for (let i = 0; i < arr.length; i++) {
+            let arr3 = [];
+            if (arr[i] !== arr[i+1]) {
+                arr3.push(arr[i]);
+            }
+        }
+
+        document.getElementById("result").innerHTML = "The original array is: " + arr + "<br>";
+        document.getElementById("result2").innerHTML = "The array after removing duplicates values: " + arr3;
+    </script>
+</body>
+</html>

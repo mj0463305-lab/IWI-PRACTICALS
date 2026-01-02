@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Listener Demo</title>
+</head>
+<body>
+
+    <h2 id="title">Hello User</h2>
+
+    <button id="changeTextBtn">Change Text</button>
+    <button id="removeBtn">Remove Text Change Event</button>
+
+    <div id="box" style="width: 150px; height: 150px; background: rgb(67, 137, 195); margin-top: 20px;"></div>
+
+    <script>
+        const title = document.getElementById("title");
+
+        function changeText() {
+            title.innerHTML = "Text Changed!";
+        }
+
+        
+        document.getElementById("changeTextBtn").addEventListener("click", changeText);
+
+        
+        document.getElementById("removeBtn").addEventListener("click", function() {
+            document.getElementById("changeTextBtn").removeEventListener("click", changeText);
+        });
+
+        
+        document.addEventListener("keydown", function(e) {
+            if (e.key === "r") {
+                document.getElementById("box").style.background = "red";
+            }
+            if (e.key === "g") {
+                document.getElementById("box").style.background = "green";
+            }
+            if (e.key === "b") {
+                document.getElementById("box").style.background = "blue";
+            }
+        });
+    </script>
+</body>
+</html>

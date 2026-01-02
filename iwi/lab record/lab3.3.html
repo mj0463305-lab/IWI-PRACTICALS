@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Function and Scope Example</title>
+</head>
+
+<body>
+    <h2>JavaScript User-Defined Functions & Scope</h2>
+
+    <button onclick="calculateArea()">Calculate Area</button>
+    <button onclick="showScope()">Show Scope Difference</button>
+
+    <p id="result"></p>
+
+    <script>
+
+        function calculateArea() {
+            const length = 8;
+            const width = 5;
+
+            const area = length * width;
+            document.getElementById("result").innerHTML = 
+                "Area of Rectangle = " + area + "<br>";
+        }
+
+        
+        function showScope() {
+            var a = 1;     
+            let b = 2;   
+            const c = 3;   
+
+            if (true) {
+                var a = 100;   
+                let b = 200;   
+            }
+
+            document.getElementById("result").innerHTML += 
+                "var a = " + a + "<br>" +
+                "let b = " + b + "<br>" +
+                "const c = " + c;
+        }
+    </script>
+</body>
+</html>

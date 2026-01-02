@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM Manipulation Example</title>
+</head>
+<body>
+    <h2>Color Boxes</h2>
+    
+    <div id="container" style="display: flex; gap: 10px;"></div>
+
+    <button id="addBox">Add Box</button>
+    <button id="removeBox">Remove Last Box</button>
+    <button id="changeBox">Change First Box Color</button>
+
+    <script>
+        const container = document.getElementById("container");
+        let boxCount = 0;
+
+        document.getElementById("addBox").addEventListener("click", function() {
+            boxCount++;
+            const box = document.createElement("div");
+            box.style.width = "100px";
+            box.style.height = "100px";
+            box.style.backgroundColor = "yellow";
+            box.style.display = "flex";
+            box.style.alignItems = "center";
+            box.style.justifyContent = "center";
+            box.textContent = boxCount;
+            container.appendChild(box);
+        });
+
+        document.getElementById("removeBox").addEventListener("click", function() {
+            if (container.lastChild) {
+                container.removeChild(container.lastChild);
+            }
+        });
+
+        document.getElementById("changeBox").addEventListener("click", function() {
+            if (container.firstChild) {
+                container.firstChild.style.backgroundColor = "orange";
+                container.firstChild.textContent = "Changed";
+            }
+        });
+    </script>
+</body>
+</html>

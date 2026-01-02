@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>sum of all number in an array</title>
+<style>
+body {
+background: #f4f7ff;
+text-align: center;
+padding-top: 120px;
+}
+h1 {
+color: #2f3e92;
+font-size: 32px;
+}
+h3 {
+background: white;
+width: 60%;
+margin: 20px auto;
+padding: 45px;
+border-radius: 10px;
+box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+font-size: 25px;
+}
+</style>
+</head>
+<body>
+<h1><u>SUM OF ALL NUMBERS IN A ARRAY</u></h1>
+<h3 id="r"></h3>
+<h3 id="result"></h3>
+<script>
+const arr = [1, 2, 3, 4, 5];
+let sum = 0;
+for (let i = 0; i < arr.length; i++) {
+sum += arr[i];
+}
+document.getElementById("r").innerHTML = "THE ELEMENTS OF ARRAY IS: <br>" + arr +"<br>";
+document.getElementById("result").innerHTML = "THE SUM OF ALL NUMBERS IN THIS ARRAY IS: <br>" + sum;
+</script>
+</body>
+</html>
